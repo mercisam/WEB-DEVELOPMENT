@@ -1,0 +1,18 @@
+body {
+    background-color: lightblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #00334d;
+}
+
+h2 {
+    color:#004466;
+}
+
+img {
+    width: 200px;
+    height: auto;
+}
